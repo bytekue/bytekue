@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi there , I'm Manar 👋 
 
-<!--
-**bytekue/bytekue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+A Software Engineering student passionate about building smart and impactful solutions.
 
-Here are some ideas to get you started:
+I enjoy turning ideas into real-world applications and continuously improving my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills:
+- Programming: Java, Python, C
+- Web: HTML, CSS, JavaScript
+- Database: MySQL
+- Tools: GitHub, Figma, Visual Studio, NetBeans
+
+## Currently:
+- Learning more about AI and UX/UI Design
+- Working on projects to expand my portfolio
+
+## Goal:
+To grow as a software engineer and contribute to meaningful technology solutions.
